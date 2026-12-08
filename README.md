@@ -120,7 +120,8 @@ Execute the program using runserver command.
 
 
 ## OUTPUT
-<img width="1672" height="941" alt="Updated_Student_Timetable_Madhumitha" src="https://github.com/user-attachments/assets/00083108-c7fe-48d9-bbd2-2a38bc0fd247" />
+<img width="1802" height="847" alt="Screenshot 2026-12-08 192801" src="https://github.com/user-attachments/assets/182ea038-be7b-4e9d-a460-e1f61059aa00" />
+
 
 ## RESULT
 The program for creating slot timetable using basic HTML tags is executed successfully.
